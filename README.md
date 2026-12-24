@@ -54,6 +54,7 @@ LINE Messaging API、Cloudflare Workers<br><br>
 
 客戶專案不公開原始碼。想看我怎麼寫程式，從這幾個檔案開始：
 
+- **[nothing-os-skill](https://github.com/woodywoody40/nothing-os-skill)**　[`assets/nos.js`](https://github.com/woodywoody40/nothing-os-skill/blob/main/skills/nothing-os/assets/nos.js)<br>讓 Claude Code 照 Nothing OS 5 的規則畫網頁。按鈕顏色從桌布取，對比不夠會自動調整。[打開示範](https://woodywoody40.github.io/nothing-os-skill/)
 - **[hanzi-dots](https://github.com/woodywoody40/hanzi-dots)**　[`src/motions.js`](https://github.com/woodywoody40/hanzi-dots/blob/main/src/motions.js)<br>把中文字變成會動的圓點圖，八個字 489 個點只用 24 條路徑。[打開試玩](https://woodywoody40.github.io/hanzi-dots/)
 - **[bibledaily](https://github.com/woodywoody40/bibledaily)**　[`backend/src/push.ts`](https://github.com/woodywoody40/bibledaily/blob/master/backend/src/push.ts)<br>每個人在自己的時區準時收到提醒。一天最多一次，失敗會重試，過期的訂閱會清掉
 - **[bibledaily](https://github.com/woodywoody40/bibledaily)**　[`web/sw.template.js`](https://github.com/woodywoody40/bibledaily/blob/master/web/sw.template.js)<br>網站改版時，已經打開的頁面不會因為舊檔案被刪掉而壞掉
