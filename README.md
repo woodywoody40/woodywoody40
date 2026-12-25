@@ -18,7 +18,7 @@
 <h3>每日讀經</h3>
 裝在手機主畫面的讀經網頁。沒有網路也能讀，每天到時間會提醒。<br><br>
 React Native Web、Hono、Cloudflare Workers、D1、Web Push<br><br>
-<a href="https://bibledaily.pages.dev/">打開網站</a>　<a href="https://github.com/woodywoody40/bibledaily">看原始碼</a>
+<a href="https://bibledaily.pages.dev/">打開網站</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://cwyworship.com/"><img src="assets/cwy.webp" width="100%" alt="CWY 敬拜學院的課程頁"></a>
@@ -54,13 +54,10 @@ LINE Messaging API、Cloudflare Workers<br><br>
 
 客戶專案不公開原始碼。想看我怎麼寫程式，從這幾個檔案開始：
 
+- **[liquid-metal-anime](https://github.com/woodywoody40/liquid-metal-anime)**　[`assets/liquid-metal.js`](https://github.com/woodywoody40/liquid-metal-anime/blob/main/skills/liquid-metal-anime/assets/liquid-metal.js)<br>照片裡的東西變成立體，淋上會流動的虹光金屬。不用 AI 生圖，全部在瀏覽器裡算。[打開試玩](https://woodywoody40.github.io/liquid-metal-anime/)
+- **[old-displays](https://github.com/woodywoody40/old-displays)**　[`assets/displays.js`](https://github.com/woodywoody40/old-displays/blob/main/skills/old-displays/assets/displays.js)<br>把文字和資料放進七種老螢幕：翻牌、磁翻點、LED、螢光管、輝光管、七段和電子紙。中文也能顯示。[打開示範](https://woodywoody40.github.io/old-displays/)
 - **[nothing-os-skill](https://github.com/woodywoody40/nothing-os-skill)**　[`assets/nos.js`](https://github.com/woodywoody40/nothing-os-skill/blob/main/skills/nothing-os/assets/nos.js)<br>讓 Claude Code 照 Nothing OS 5 的規則畫網頁。按鈕顏色從桌布取，對比不夠會自動調整。[打開示範](https://woodywoody40.github.io/nothing-os-skill/)
 - **[hanzi-dots](https://github.com/woodywoody40/hanzi-dots)**　[`src/motions.js`](https://github.com/woodywoody40/hanzi-dots/blob/main/src/motions.js)<br>把中文字變成會動的圓點圖，八個字 489 個點只用 24 條路徑。[打開試玩](https://woodywoody40.github.io/hanzi-dots/)
-- **[bibledaily](https://github.com/woodywoody40/bibledaily)**　[`backend/src/push.ts`](https://github.com/woodywoody40/bibledaily/blob/master/backend/src/push.ts)<br>每個人在自己的時區準時收到提醒。一天最多一次，失敗會重試，過期的訂閱會清掉
-- **[bibledaily](https://github.com/woodywoody40/bibledaily)**　[`web/sw.template.js`](https://github.com/woodywoody40/bibledaily/blob/master/web/sw.template.js)<br>網站改版時，已經打開的頁面不會因為舊檔案被刪掉而壞掉
-- **[ENC](https://github.com/woodywoody40/ENC)**　[`functions/api/lib/auth.ts`](https://github.com/woodywoody40/ENC/blob/main/functions/api/lib/auth.ts)<br>上一版個人網站的後台，用 Cloudflare Access 的 JWT 確認寫入的人是我
-- **[calculator](https://github.com/woodywoody40/calculator)**　[`calculate.ts`](https://github.com/woodywoody40/calculator/blob/main/calculate.ts)<br>不用 `eval` 的四則運算，換算大筆金額不會有小數誤差
-- **[stocksee](https://github.com/woodywoody40/stocksee)**　[`tests/history.test.mjs`](https://github.com/woodywoody40/stocksee/blob/main/tests/history.test.mjs)<br>兩張卡片要同一檔股票時，只向證交所查一次
 
 <br>
 
